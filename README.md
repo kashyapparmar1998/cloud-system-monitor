@@ -2,7 +2,7 @@
 
 ![Node.js CI](https://github.com/kashyapparmar1998/cloud-system-monitor/actions/workflows/ci.yml/badge.svg)
 
-A lightweight cloud-native monitoring web service and REST API built with Node.js and Express. [cite: 665] It features automated unit testing with Continuous Integration (CI) using GitHub Actions and automated Continuous Deployment (CD) on Render Cloud. [cite: 666]
+A lightweight cloud-native monitoring web service and REST API built with Node.js and Express.It features automated unit testing with Continuous Integration (CI) using GitHub Actions and automated Continuous Deployment (CD) on Render Cloud. [cite: 666]
 
 ---
 
